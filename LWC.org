@@ -1,0 +1,22 @@
+**LWC life cycle hooks**
+https://www.apexhours.com/lifecycle-hooks-in-lightning-web-component/
+
+
+**Render Multiple templates**
+
+import { LightningElement } from "lwc";
+import templateOne from "./templateOne.html";
+import templateTwo from "./templateTwo.html";
+
+export default class MiscMultipleTemplates extends LightningElement {
+  showTemplateOne = true;
+
+  render() {
+    return this.showTemplateOne ? templateOne : templateTwo;
+  }
+
+  switchTemplate() {
+    this.showTemplateOne = !this.showTemplateOne;
+  }
+}
+
